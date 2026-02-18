@@ -37,12 +37,7 @@ mdy.date(month, day, year, nineteen = TRUE, fillday = FALSE,
   years, a filler seems defensible.
 }
 \references{
-  Press, W. H., Teukolsky, S. A., Vetterling, W. T., and Flannery,
-  B. P. (1992).
-  \emph{Numerical Recipes: The Art of Scientific Computing (Second
-    Edition)}.
-  Cambridge University Press.
-
+  \bibshow{date::Press+Teukolsky+Vetterling:1992}
 }
 \seealso{
   \code{\link{date.mmddyy}}, 
